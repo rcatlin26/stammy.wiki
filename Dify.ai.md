@@ -1,4 +1,3 @@
-# Dify.ai
 Dify is an open-source platform that enables the development of LLM applications. Stammy is maintained through a [deployment](https://app.genai4all.org/signin) of Dify.ai run on Professor Wei Chen's local, private server.
 ## Creating a Chatbot like Stammy
 Outlined below is the process used to create a chatbot with the same basic functionalities as Stammy.
