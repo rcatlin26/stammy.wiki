@@ -12,8 +12,14 @@ Outlined below is the process used to create a chatbot with the same basic funct
 7. Click the model (e.g. "gpt-3.5-turbo-1106") box found in the top right
 8. Find and select the latest version of GPT4 ("gpt-4-0125-preview" as of 4/6/2024)
 9. In the same "Model" window, click the dropdown labeled "Load Presents" and select "Balanced"
-### Enable Plugins and Add the WebScraper Tool
+### Enable plugins and add the WebScraper tool
 10. Navigate to the "Orchestrate" tab
 11. Click the dropdown labeled "Basic Assistant" at the top of the page and change the selection to "Agent Assistant"
 12. In the "Tools" box, click "Add"
 13. Find the WebScraper tool, and click "Add"
+### Enable RAG files from the knowledge base
+14. Navigate to the "Orchestrate" tab
+15. Find the "Context" box and click "Add"
+16. Select all relevant reference knowledge, then click "Add"
+### Customize the chatbot
+17. Add an instruction prompt
