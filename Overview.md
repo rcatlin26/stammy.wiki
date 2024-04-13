@@ -4,9 +4,9 @@ Stammy is an artificial intelligence-enabled chatbot that operates as a UConn St
 Stammy is the final product of a capstone project for the Analytics & Information Management major at the UConn Storrs campus. Four students were tasked by UConn's Digital Frontiers Initiative to create a chatbot for the UConn Stamford admissions office, to be implemented on its website for regular usage.
 # Contact Us
 * Wei Chen - project sponsor & final owner
-- Phone: 
-- Email: 
+    - Phone: 
+    - Email: 
 * Ryan Catlin - team lead
-*
-*
-* 
+    - Email: 
+* Maria Akram - project manager
+    - Email: 
