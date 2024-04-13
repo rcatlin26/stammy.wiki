@@ -37,6 +37,7 @@ Stammy has been outfitted with nine pieces of knowledge derived from flyers prov
 * Student Discounts
 * What Makes UConn Stamford Unique
 * Visitor Guide
+
 These documents provide valuable Stamford-specific information that the chatbot searches for before using plugins like the webscraper or information from its training data.
 
 ## Preparing the knowledge
@@ -54,4 +55,26 @@ The following steps were taken to add knowledge to Stammy's knowledge base:
 1. Navigate to the "Knowledge" tab and click "Create Knowledge"
 2. Upload your file(s) in the "Upload text file" box, then click "next"
 ### Processing the knowledge
-3. In the "Chunk settings" box, change the selection from automatic to custom
+3. In the "Chunk settings" box, change the selection from "Automatic" to "Custom"
+ - Input the separator character(s) you used to distinguish between your chunks in the "Segment identifier" box
+ - Set the "Maximum chunk length" to a number of characters that _at least_ encapsulates your largest chunk within the uploaded document(s)
+ - Set the "Chunk overlap" to 10-15% of the "Maximum chunk length"
+ - Configure the text preprocessing rules as you see fit
+ - Click "Confirm & Preview"
+4. Set the "Index mode" to "High Quality"
+5. Set the "Retrieval setting" to "Hybrid Search"
+ - Choose a "Rerank Model" for the hybrid search method
+  - Requires the configuration of a third-party rerank model API (Stammy uses a model from Cohere)
+6. At the bottom of the page, click "Save & Process"
+7. Click "Go to document"
+### Clarifying the knowledge
+8. On the left side of the screen, switch to the "settings" tab
+9. Change the "Knowledge Name" to something accurate to the knowledge
+10. Create a "Knowledge description"; details on how to write a good description can be found in the [Dify documentation](https://docs.dify.ai/features/datasets#how-to-write-a-good-dataset-description)
+11. Scroll to the bottom of the page and click "Save"
+### Enable knowledge for the chatbot
+12. Repeat steps 1-11 for all knowledge you wish to upload
+13. Navigate to the "Studio" tab and click on your chatbot
+14. In the "Context" box, click "Add"
+15. Select all of the knowledge you want your chatbot to reference, then click "Add"
+
