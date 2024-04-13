@@ -40,31 +40,32 @@ Stammy has been outfitted with nine pieces of knowledge derived from flyers prov
 
 These documents provide valuable Stamford-specific information that the chatbot searches for before using plugins like the webscraper or information from its training data.
 
-## Preparing the knowledge
+## Preparing the Knowledge
 When adding new knowledge to the knowledge base on Dify, it is important to first format the information in a way that can be best interpreted by the bot. With text-based information, here are some important guidelines:
 ### Formatting guidelines
 * 'Chunk' the text as much as you can; separate the information into paragraphs or sections so that each focuses on one distinct, general idea.
 * Ensure that chunks are separated in a clear way; Between each chunk should be the same separator, be it a new line or a specific character / set of characters. When uploading the knowledge to Dify, you will specify the separator on which chunks should be distinguished (Stammy's knowledge base uses '-.-' as a separator).
 * If possible, use markdown format for the information contained in the knowledge base, as LLMs tend to interpret this the best.
 * Save the files in a clean text file format such as .md .txt, or .docx.
-## Planning knowledge groupings
+### Planning knowledge groupings
 If multiple files relate to one overarching topic, they can be combined into one piece of knowledge. Consider which files relate to which topics, but keep in mind that more specificity tends to help the bot parse through knowledge. For Stammy, we created one piece of knowledge for each file/flyer.
-## Uploading knowledge to Dify
+
+## Uploading Knowledge to Dify
 The following steps were taken to add knowledge to Stammy's knowledge base:
 ### Upload file(s)
 1. Navigate to the "Knowledge" tab and click "Create Knowledge"
 2. Upload your file(s) in the "Upload text file" box, then click "next"
 ### Processing the knowledge
 3. In the "Chunk settings" box, change the selection from "Automatic" to "Custom"
- - Input the separator character(s) you used to distinguish between your chunks in the "Segment identifier" box
- - Set the "Maximum chunk length" to a number of characters that _at least_ encapsulates your largest chunk within the uploaded document(s)
- - Set the "Chunk overlap" to 10-15% of the "Maximum chunk length"
- - Configure the text preprocessing rules as you see fit
- - Click "Confirm & Preview"
+    - Input the separator character(s) you used to distinguish between your chunks in the "Segment identifier" box
+    - Set the "Maximum chunk length" to a number of characters that _at least_ encapsulates your largest chunk within the uploaded document(s)
+    - Set the "Chunk overlap" to 10-15% of the "Maximum chunk length"
+    - Configure the text preprocessing rules as you see fit
+    - Click "Confirm & Preview"
 4. Set the "Index mode" to "High Quality"
 5. Set the "Retrieval setting" to "Hybrid Search"
- - Choose a "Rerank Model" for the hybrid search method
-  - Requires the configuration of a third-party rerank model API (Stammy uses a model from Cohere)
+    - Choose a "Rerank Model" for the hybrid search method
+        - Requires the configuration of a third-party rerank model API (Stammy uses a model from Cohere)
 6. At the bottom of the page, click "Save & Process"
 7. Click "Go to document"
 ### Clarifying the knowledge
