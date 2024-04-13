@@ -79,3 +79,38 @@ The following steps were taken to add knowledge to Stammy's knowledge base:
 14. In the "Context" box, click "Add"
 15. Select all of the knowledge you want your chatbot to reference, then click "Add"
 
+# Instruction Prompt (Prompt Engineering)
+The instruction prompt is a crucial element in shaping how the chatbot interacts with users. It acts as the initial guide for the LLM, setting the tone and focus of the conversation. Here's how you can effectively craft and implement an instruction prompt for a chatbot like Stammy:
+
+## Crafting an Effective Instruction Prompt
+
+### Define the Chatbot's Role
+- Determine the primary function of your chatbot. For Stammy, as it's centered around providing information related to UConn Stamford, the role might be "informative guide."
+
+### Tailor the Language and Tone
+- Choose language and tone that reflects the brand or institution the chatbot represents. For a university setting, a friendly yet professional tone might be most appropriate.
+
+### Include User Interaction Guidelines
+- Specify how users should interact with the chatbot. This can include instructions on how to phrase questions or commands to get the best responses.
+
+### Provide Examples
+- Offer example queries to help users understand the types of questions they can ask. This is particularly helpful in educational settings where users might seek specific information.
+
+### Focus on User Needs
+- Consider the typical user's needs and tailor the prompt to address these directly. For Stammy, this might involve highlighting key topics like application processes, campus life, and student services.
+
+## Implementing the Instruction Prompt
+
+### Add to the Chatbot
+1. Navigate to your chatbot in the Dify "Studio" tab.
+2. Go to the "Instruction Prompt" box within the bot's setup page.
+3. Enter your crafted instruction prompt.
+
+### Test and Iterate
+- After adding the prompt, conduct tests with different user queries to see how the chatbot responds. Pay attention to the relevance and clarity of the chatbot's responses.
+- Use feedback to refine the instruction prompt. Making adjustments based on user interactions can significantly improve the chatbot's effectiveness.
+
+### Continuous Updates
+- Periodically update the instruction prompt based on changes to the chatbot's knowledge base or shifts in user needs. Keeping the instruction prompt relevant is key to maintaining an effective user interaction.
+
+By following these steps and focusing on a well-crafted instruction prompt, you'll set a strong foundation for your chatbot's interactions, ensuring that it effectively meets the needs of its users and represents its institution appropriately.
