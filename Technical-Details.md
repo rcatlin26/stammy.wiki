@@ -55,7 +55,7 @@ The following steps were taken to add knowledge to Stammy's knowledge base:
 ### Upload file(s)
 1. Navigate to the "Knowledge" tab and click "Create Knowledge"
 2. Upload your file(s) in the "Upload text file" box, then click "next"
-### Processing the knowledge
+### Process the knowledge
 3. In the "Chunk settings" box, change the selection from "Automatic" to "Custom"
     - Input the separator character(s) you used to distinguish between your chunks in the "Segment identifier" box
     - Set the "Maximum chunk length" to a number of characters that _at least_ encapsulates your largest chunk within the uploaded document(s)
@@ -68,7 +68,7 @@ The following steps were taken to add knowledge to Stammy's knowledge base:
         - Requires the configuration of a third-party rerank model API (Stammy uses a model from Cohere)
 6. At the bottom of the page, click "Save & Process"
 7. Click "Go to document"
-### Clarifying the knowledge
+### Clarify the knowledge
 8. On the left side of the screen, switch to the "Settings" tab
 9. Change the "Knowledge Name" to something accurate to the knowledge
 10. Create a "Knowledge description"; details on how to write a good description can be found in the [Dify documentation](https://docs.dify.ai/features/datasets#how-to-write-a-good-dataset-description)
