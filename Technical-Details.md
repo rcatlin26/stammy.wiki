@@ -69,7 +69,7 @@ The following steps were taken to add knowledge to Stammy's knowledge base:
 6. At the bottom of the page, click "Save & Process"
 7. Click "Go to document"
 ### Clarifying the knowledge
-8. On the left side of the screen, switch to the "settings" tab
+8. On the left side of the screen, switch to the "Settings" tab
 9. Change the "Knowledge Name" to something accurate to the knowledge
 10. Create a "Knowledge description"; details on how to write a good description can be found in the [Dify documentation](https://docs.dify.ai/features/datasets#how-to-write-a-good-dataset-description)
 11. Scroll to the bottom of the page and click "Save"
