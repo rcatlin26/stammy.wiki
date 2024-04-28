@@ -4,8 +4,8 @@ Outlined below is the process used to create a chatbot with the same basic funct
 ### Create a new bot
 1. Sign in to the platform
 2. Navigate to the "Studio" tab
-3. Click "Create new App"
-4. Select the "Assistant" option and enter a name for the chatbot
+3. Click "Create from Blank"
+4. Select the "Agent" option and enter a name for the chatbot
 5. Click "Create"
 ### Configure the LLM
 6. Navigate to the bot's "Orchestrate" tab
@@ -14,15 +14,21 @@ Outlined below is the process used to create a chatbot with the same basic funct
 9. In the same "Model" window, click the dropdown labeled "Load Presents" and select "Balanced"
 ### Enable plugins and add the WebScraper tool
 10. Navigate to the "Orchestrate" tab
-11. Click the dropdown labeled "Basic Assistant" at the top of the page and change the selection to "Agent Assistant"
-12. In the "Tools" box, click "Add"
-13. Find the WebScraper tool, and click "Add"
+11. In the "Tools" box, click "Add"
+12. Find the WebScraper tool, and click "Add"
 ### Enable RAG files from the knowledge base
-14. Navigate to the "Orchestrate" tab
-15. Find the "Context" box and click "Add"
-16. Select all relevant reference knowledge, then click "Add"
+13. Navigate to the "Orchestrate" tab
+14. Find the "Context" box and click "Add"
+15. Select all relevant reference knowledge, then click "Add"
+### Add an introductory message (optional)
+16. Navigate to the "Orchestrate" tab
+17. Click "ADD FEATURE" at the bottom of the page
+18. Enable "Conversation remakers"
+19. Close the pop-up window
+20. Click "Write opener" in the "Conversation Opener" box and type a message
+21. Click "Save"
 ### Customize the chatbot
-17. Add an instruction prompt
+22. Add an instruction prompt
 
 # Knowledge Base (Retrieval-Augmented Generation)
 Retrieval-augmented generation is a framework that allows the chatbot to call on specified knowledge when generating a response to a query. This allows the chatbot to fulfill more specific use cases and pull from information that wouldn't otherwise be in the large language model's training data.
@@ -80,24 +86,27 @@ The following steps were taken to add knowledge to Stammy's knowledge base:
 15. Select all of the knowledge you want your chatbot to reference, then click "Add"
 
 # Instruction Prompt (Prompt Engineering)
-The instruction prompt is a crucial element in shaping how the chatbot interacts with users. It acts as the initial guide for the LLM, setting the tone and focus of the conversation. Here's how you can effectively craft and implement an instruction prompt for a chatbot like Stammy:
+The instruction prompt is a crucial element in shaping how the chatbot interacts with users. It acts as the initial guide for the LLM, setting the tone and focus of the conversation.
 
 ## Crafting an Effective Instruction Prompt
 
+### Use Optimal Formatting
+Utilize markdown formatting. LLMs tend to interpret this format of text organization very well.
+
 ### Define the Chatbot's Role
-- Determine the primary function of your chatbot. For Stammy, as it's centered around providing information related to UConn Stamford, the role might be "informative guide."
+Determine the primary function of your chatbot. For Stammy, as it's centered around providing information related to UConn Stamford, the role might be "informative guide."
 
 ### Tailor the Language and Tone
-- Choose language and tone that reflects the brand or institution the chatbot represents. For a university setting, a friendly yet professional tone might be most appropriate.
+Choose language and tone that reflects the brand or institution the chatbot represents. For a university setting, a friendly yet professional tone might be most appropriate.
 
 ### Include User Interaction Guidelines
-- Specify how users should interact with the chatbot. This can include instructions on how to phrase questions or commands to get the best responses.
+Specify how users should interact with the chatbot. This can include instructions on how to phrase questions or commands to get the best responses.
 
 ### Provide Examples
-- Offer example queries to help users understand the types of questions they can ask. This is particularly helpful in educational settings where users might seek specific information.
+Offer example queries to help users understand the types of questions they can ask. This is particularly helpful in educational settings where users might seek specific information.
 
 ### Focus on User Needs
-- Consider the typical user's needs and tailor the prompt to address these directly. For Stammy, this might involve highlighting key topics like application processes, campus life, and student services.
+Consider the typical user's needs and tailor the prompt to address these directly. For Stammy, this might involve highlighting key topics like application processes, campus life, and student services.
 
 ## Implementing the Instruction Prompt
 
@@ -114,3 +123,27 @@ The instruction prompt is a crucial element in shaping how the chatbot interacts
 - Periodically update the instruction prompt based on changes to the chatbot's knowledge base or shifts in user needs. Keeping the instruction prompt relevant is key to maintaining an effective user interaction.
 
 By following these steps and focusing on a well-crafted instruction prompt, you'll set a strong foundation for your chatbot's interactions, ensuring that it effectively meets the needs of its users and represents its institution appropriately.
+
+## Stammy's Instruction Prompt
+Stammy's instruction prompt contains a high level of detail, and is broken down into sections for clarity.
+
+### Role
+A short, high-level overview of the chatbot's name and role.
+
+### Tools
+Explains to the chatbot that it has access to the webscraper tool and how to utilize it. Specifies the URLs which Stammy is supposed to access for information. 
+
+### Workflow
+Describes the way and order in which Stammy is supposed to operate. Broken up into steps:
+- Conversation Opener - Explains the introductory message and how Stammy is supposed to utilize the user's response to inform later answers.
+- Answering Questions - Describes to Stammy that it should first search the knowledge base for answers, then try the webscraper. Explains what to do if an answer cannot be found.
+
+### Guidelines
+Outlines further guidelines which Stammy should follow in its operations, such as:
+- Limiting Stammy to only answer questions regarding UConn and UConn Stamford; it should not answer general queries that one might ask ChatGPT.
+- Encouraging Stammy to be thorough in its search for knowledge and webscraping. This improved the performance and success rate of Stammy substantially.
+- Discouraging Stammy from providing information about graduate programs; the UConn Stamford admissions office only deals with undergraduate programs.
+This section is ideal for making quick and specific alterations to Stammy.
+
+### Relevant Information
+Good for hard-coding in details that Stammu can easily access and accurately convey. Currently contains the contact information for UConn Stamford Admissions.
