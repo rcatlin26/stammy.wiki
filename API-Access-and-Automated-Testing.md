@@ -10,3 +10,6 @@ Pings the API and runs the test queries from "input.txt" through the chatbot. Re
 - Be sure to retrieve the secret API key for the chatbot from the "API Access" page and include this in the code
 ## output.txt
 Contains the chatbot's responses to test queries.
+
+# CAUTION
+Be careful with the automation process of these queries. Each query to premium LLMs like GPT4 incurs a monetary cost; ensure that the script is not testing too many queries or looping through the queries in perpetuity.
